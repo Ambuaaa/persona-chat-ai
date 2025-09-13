@@ -9,7 +9,7 @@ export default function Header() {
         <div className="flex items-center gap-4">
           <div className="flex items-center gap-3 px-4 py-2 rounded-full bg-white/5 backdrop-blur border border-white/10 hover:bg-white/10 transition-all duration-300">
             <img
-              src="https://www.chaicode.com/chaicode-white.svg"
+              src="https://www.linkedin.com/company/chaicodehq"
               alt="Chai aur Code"
               className="h-7 w-auto brightness-110"
             />
@@ -20,14 +20,7 @@ export default function Header() {
 
         <nav className="hidden md:flex items-center gap-2">
           <a
-            href="https://www.youtube.com/@ankitchaudhary6724"
-            className="flex items-center gap-2 px-4 py-2 rounded-full text-white/80 hover:text-white hover:bg-white/10 backdrop-blur transition-all duration-300 border border-transparent hover:border-white/20"
-          >
-            <Youtube className="w-4 h-4" />
-            <span className="font-medium">YouTube</span>
-          </a>
-          <a
-            href="https://github.com/ankitwork9808/persona-chat-ai"
+            href="https://github.com/Ambuaaa"
             className="flex items-center gap-2 px-4 py-2 rounded-full text-white/80 hover:text-white hover:bg-white/10 backdrop-blur transition-all duration-300 border border-transparent hover:border-white/20"
           >
             <Github className="w-4 h-4" />

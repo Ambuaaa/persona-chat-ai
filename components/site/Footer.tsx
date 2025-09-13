@@ -8,7 +8,7 @@ const Footer = () => {
           <div className="text-center">
             <p className="text-white/60 text-sm">
               Made with <span className="text-red-400 animate-pulse">♥</span> by{" "}
-              <span className="text-white font-medium">Ankit Chaudhary</span>
+              <span className="text-white font-medium">Abhishek</span>
             </p>
           </div>
         </div>
