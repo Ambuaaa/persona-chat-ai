@@ -1,9 +1,9 @@
 # AI Persona Interaction Platform
 
-Demo url: https://persona-chat-ai-p6gz.vercel.app/
 ![Main Screen](/screenshots/main_screen.png)
 
 ## 📌 Overview
+
 This project is an **AI-powered multi-persona conversational platform** built with **Next.js** and **Google Gemini API**.  
 It allows users to interact with AI agents that embody the tone, style, and expertise of real-life public figures — currently including **Piyush Garg** and **Hitesh Choudhary**.
 
@@ -12,6 +12,7 @@ The goal is to replicate **teaching style, expertise, and personality traits** u
 ---
 
 ## 🎯 Key Features
+
 - **Multi-persona support** – Switch between different educator personas.
 - **Next.js Frontend** – Fast, SEO-friendly, responsive web app.
 - **Gemini AI Backend** – Realistic, tone-matched conversational responses.
@@ -24,6 +25,7 @@ The goal is to replicate **teaching style, expertise, and personality traits** u
 ---
 
 ## 🛠 Tech Stack
+
 - **Frontend:** Next.js (React framework)
 - **Backend:** Google Gemini API
 - **Styling:** Tailwind CSS
@@ -34,7 +36,9 @@ The goal is to replicate **teaching style, expertise, and personality traits** u
 ---
 
 ## 📂 Data Sources
+
 All persona data is **collected only from publicly available sources**, such as:
+
 1. YouTube videos & livestreams
 2. Official websites
 3. Social media posts (Instagram, LinkedIn, Twitter/X)
@@ -44,6 +48,7 @@ All persona data is **collected only from publicly available sources**, such as:
 ---
 
 ## ⚖️ Ethical & Privacy Disclaimer
+
 - No private or confidential information is included.
 - All tone, style, and response patterns are **derived from public material**.
 - This project is for **educational and research purposes only**.
@@ -52,7 +57,9 @@ All persona data is **collected only from publicly available sources**, such as:
 ---
 
 ## 🚀 Usage
+
 1. Clone the repo and install dependencies:
+
 ```bash
 git clone <repo-url>
 cd ai-persona-platform
@@ -60,11 +67,13 @@ npm install
 ```
 
 2. Add your Gemini API key in .env:
+
 ```bash
 GEMINI_API_KEY=your_api_key
 ```
 
 3. Run the development server:
+
 ```bash
 npm run dev
 ```
